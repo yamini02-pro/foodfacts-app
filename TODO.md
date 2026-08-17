@@ -45,3 +45,5 @@
 21. Deploy to Netlify
 
 22. attempt_completion with live URL, PR notes
+
+Project submission
